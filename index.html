@@ -29,6 +29,14 @@
     .details { display: flex; flex-wrap: wrap; gap: .7rem; margin: 2.3rem 0 0; padding: 0; list-style: none; }
     .details li { border: 1px solid #c9e2f4; border-radius: 100px; padding: .6rem 1rem; background: #edf7ff; color: #245a88; font-size: .95rem; }
     .closing { margin: 2.7rem 0 0; color: #3c729e; letter-spacing: .01em; }
+    .projects { margin-top: 2rem; padding: clamp(1.5rem, 5vw, 3rem); border: 1px solid #d6e7f5; border-radius: 20px; background: #fff; }
+    .projects h2 { margin: 0 0 1.5rem; font-size: 2rem; }
+    .project-card h3 { margin: 0 0 .8rem; font-size: 1.4rem; }
+    .project-card p { color: #354f69; line-height: 1.75; }
+    .project-links { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.2rem; }
+    .project-links a { display: inline-block; padding: .7rem 1rem; border: 1px solid #b7d7ef; border-radius: 10px; color: #235d9a; background: #edf7ff; text-decoration: none; font-weight: 650; }
+    .project-links a:hover { background: #dcefff; }
+    .project-links a:focus-visible { outline: 3px solid #327ebd; outline-offset: 3px; }
     footer { border-top: 1px solid #d6e7f5; padding: 1.5rem 0 2rem; color: #52718e; font-size: .9rem; }
     @media (max-width: 600px) { .page { width: min(100% - 2rem, 980px); } header { padding: 1.5rem 0; } .tag { font-size: .78rem; text-align: right; } main { padding: 1rem 0 3rem; } }
   </style>
@@ -50,6 +58,19 @@
           <li>Learning Python</li>
         </ul>
         <p class="closing">Here's to learning, creating, and following curiosity. ✦</p>
+      </section>
+      <section class="projects" id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <article class="project-card" aria-labelledby="typing-title">
+          <p class="eyebrow">Personal project · Week 3</p>
+          <h3 id="typing-title">Typing, In Your Hands</h3>
+          <p>An interactive typing practice app with real-time WPM, accuracy tracking, personalized feedback, and playful pet animations.</p>
+          <p>Built with HTML, CSS, and JavaScript. Designed for practice with a physical keyboard on a desktop or laptop.</p>
+          <div class="project-links">
+            <a href="https://github.com/cirirircle/Typing-In-Your-Hands">Source on GitHub</a>
+            <a href="https://cirirircle.github.io/Typing-In-Your-Hands/">Live Demo</a>
+          </div>
+        </article>
       </section>
     </main>
     <footer>Made with curiosity, in shades of blue.</footer>
